@@ -1,0 +1,221 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-08-29 15:58:18.337143",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company_profile__basic_info_section",
+  "official_company_name",
+  "company_address",
+  "main_contact_email__phone_number",
+  "vat_registration_number",
+  "official_vat_certificate",
+  "bank_account_details",
+  "company_logo",
+  "your_new_system_web_link",
+  "system_preferences_section",
+  "invoice_number_format",
+  "custom_format_specification",
+  "logicalfunctional_customization",
+  "sample_document_formats",
+  "master_data__accounting_setup_section",
+  "user_details",
+  "chart_of_accounts_coa",
+  "partner_master_data",
+  "opening_balances__sub_ledger_migration_section",
+  "final_trial_balance",
+  "open_customer_invoices_ar",
+  "open_vendor_bills_ap",
+  "unallocated_payments",
+  "bank_reconciliation",
+  "fixed_asset_register",
+  "inventory_valuation",
+  "sign_off__verification_section",
+  "prepared_by_customer",
+  "submission_date",
+  "confirmation"
+ ],
+ "fields": [
+  {
+   "fieldname": "company_profile__basic_info_section",
+   "fieldtype": "Section Break",
+   "label": "Company Profile  Basic Info"
+  },
+  {
+   "fieldname": "official_company_name",
+   "fieldtype": "Data",
+   "label": "Official Company Name"
+  },
+  {
+   "fieldname": "company_address",
+   "fieldtype": "Text",
+   "label": "Company Address"
+  },
+  {
+   "fieldname": "main_contact_email__phone_number",
+   "fieldtype": "Data",
+   "label": "Main Contact Email  Phone Number"
+  },
+  {
+   "fieldname": "vat_registration_number",
+   "fieldtype": "Data",
+   "label": "VAT Registration Number"
+  },
+  {
+   "fieldname": "official_vat_certificate",
+   "fieldtype": "Attach",
+   "label": "Official VAT Certificate"
+  },
+  {
+   "fieldname": "bank_account_details",
+   "fieldtype": "Text",
+   "label": "Bank Account Details"
+  },
+  {
+   "fieldname": "company_logo",
+   "fieldtype": "Attach Image",
+   "label": "Company Logo"
+  },
+  {
+   "fieldname": "your_new_system_web_link",
+   "fieldtype": "Data",
+   "label": "Your New System Web Link"
+  },
+  {
+   "fieldname": "system_preferences_section",
+   "fieldtype": "Section Break",
+   "label": "System Preferences"
+  },
+  {
+   "fieldname": "invoice_number_format",
+   "fieldtype": "Select",
+   "label": "Invoice Number Format",
+   "options": "Standard Format(INV/YYYY/MM/00001)\nCustom Format"
+  },
+  {
+   "fieldname": "custom_format_specification",
+   "fieldtype": "Data",
+   "label": "Custom Format Specification"
+  },
+  {
+   "fieldname": "logicalfunctional_customization",
+   "fieldtype": "Text",
+   "label": "Logical/Functional Customization"
+  },
+  {
+   "fieldname": "sample_document_formats",
+   "fieldtype": "Attach",
+   "label": "Sample Document Formats"
+  },
+  {
+   "fieldname": "master_data__accounting_setup_section",
+   "fieldtype": "Section Break",
+   "label": "Master Data  Accounting Setup"
+  },
+  {
+   "fieldname": "user_details",
+   "fieldtype": "Attach",
+   "label": "User Details"
+  },
+  {
+   "fieldname": "chart_of_accounts_coa",
+   "fieldtype": "Attach",
+   "label": "Chart of Accounts (COA)"
+  },
+  {
+   "fieldname": "partner_master_data",
+   "fieldtype": "Attach",
+   "label": "Partner Master Data"
+  },
+  {
+   "fieldname": "opening_balances__sub_ledger_migration_section",
+   "fieldtype": "Section Break",
+   "label": "Opening Balances  Sub Ledger Migration"
+  },
+  {
+   "fieldname": "final_trial_balance",
+   "fieldtype": "Attach",
+   "label": "Final Trial Balance"
+  },
+  {
+   "fieldname": "open_customer_invoices_ar",
+   "fieldtype": "Attach",
+   "label": "Open Customer Invoices (AR)"
+  },
+  {
+   "fieldname": "open_vendor_bills_ap",
+   "fieldtype": "Attach",
+   "label": "Open Vendor Bills (AP)"
+  },
+  {
+   "fieldname": "unallocated_payments",
+   "fieldtype": "Attach",
+   "label": "Unallocated Payments"
+  },
+  {
+   "fieldname": "bank_reconciliation",
+   "fieldtype": "Attach",
+   "label": "Bank Reconciliation"
+  },
+  {
+   "fieldname": "fixed_asset_register",
+   "fieldtype": "Attach",
+   "label": "Fixed Asset Register"
+  },
+  {
+   "fieldname": "inventory_valuation",
+   "fieldtype": "Attach",
+   "label": "Inventory Valuation"
+  },
+  {
+   "fieldname": "sign_off__verification_section",
+   "fieldtype": "Section Break",
+   "label": "Sign Off  Verification"
+  },
+  {
+   "fieldname": "prepared_by_customer",
+   "fieldtype": "Data",
+   "label": "Prepared By Customer"
+  },
+  {
+   "fieldname": "submission_date",
+   "fieldtype": "Date",
+   "label": "Submission Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "confirmation",
+   "fieldtype": "Check",
+   "label": "Confirmation"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-29 18:22:23.219133",
+ "modified_by": "Administrator",
+ "module": "Requirement Form App",
+ "name": "Client Requirement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
